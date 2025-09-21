@@ -1,0 +1,27 @@
+{
+  "project_name": "Kovalam Pilot - Plot A",
+  "project_id": "KOVALAM-PLT-A-2025-09",
+  "site_coordinates": {
+    "latitude": 8.7786,
+    "longitude": 76.9782
+  },
+  "country": "India",
+  "ecosystem_type": "Mangrove",
+  "uploader": {
+    "organization": "CoastalCare NGO",
+    "contact_name": "A. Fieldworker",
+    "contact_email": "fieldworker@coastalcare.org",
+    "device_id": "device-001"
+  },
+  "sampling_date": "2025-09-22",
+  "plot_id": "Plot-A-01",
+  "notes": "Restoration planting 2 years prior. Soil cores taken to 50 cm depth. Photos are geotagged.",
+  "sample_files": [
+    "site_photo.jpg",
+    "soil_report.pdf",
+    "soil_lab_results.csv",
+    "satellite_snapshot.jpg"
+  ],
+  "methodology_reference": "VM0033-compatible sampling; IPCC Wetlands Supplement guidance",
+  "data_version": "1.0"
+}

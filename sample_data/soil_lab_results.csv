@@ -1,0 +1,4 @@
+sample_id,depth_top_cm,depth_bottom_cm,organic_carbon_g_per_kg,bulk_density_g_per_cm3,moisture_percent
+PLTA-2025-09-22-01,0,10,25.3,0.92,42.1
+PLTA-2025-09-22-01,10,30,18.7,1.05,38.4
+PLTA-2025-09-22-01,30,50,12.4,1.18,34.0
